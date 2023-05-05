@@ -9,7 +9,7 @@ https://github.com/pe3zx/crowdstrike-falcon-queries
 
 https://research.kudelskisecurity.com/2023/02/09/pbr-and-kittens-a-case-involving-apt-35-presented-cactuscon-11/
 
-https://www.megancarney.com/presentations/ThreatHuntingMacOS.pdf (20. sayfada kaldım  )
+https://www.megancarney.com/presentations/ThreatHuntingMacOS.pdf 
 https://resources.infosecinstitute.com/topic/threat-hunting-for-suspicious-registry-and-system-file-changes/
 
 https://thisweekin4n6.com/
